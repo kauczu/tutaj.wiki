@@ -11,6 +11,9 @@
 - hasło pokoju, link z zaproszeniem, skróty klawiszowe (M, V, S, H, C, R, P)
 - obraz w obrazie (przeglądarka: Chrome, Edge) – małe okno z kamerami zawsze na wierzchu, z przyciskami mikrofonu,
   kamery i rozłączenia; przycisk lub P, a w Chrome/Edge otwiera się samo po przejściu do innej karty
+- na telefonie rozmówca zajmuje cały ekran, a własna kamera to małe okienko w rogu (przeciągnij w inny róg, dotknij,
+  żeby zamienić widoki); pasek przycisków chowa się sam, a rzadziej używane opcje i przełączenie kamery przód/tył
+  są pod „⋯”
 - [[Nakładka na grę]] (aplikacja desktopowa) – małe kamery współgraczy nad grą, skróty działające w grze
 - profil jakości „Gra” – dźwięk studyjny (opcjonalnie z usuwaniem echa), kamera 1080p, kodowanie sprzętowe i limit
   wysyłania, zob. [[Jakość i profil Gra]]
